@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    
+    <!-- SEO Meta Tags -->
+    <title>Beautiful Analog Clock - Modern JavaScript Clock with Dark Mode</title>
+    <meta name="description" content="A stunning analog clock built with HTML, CSS, and JavaScript. Features beautiful gradients, smooth animations, dark/light theme toggle, and responsive design.">
+    <meta name="keywords" content="analog clock, javascript clock, css clock, html clock, modern clock, dark mode, responsive design, beautiful clock">
+    <meta name="author" content="Your Name">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Beautiful Analog Clock - Modern JavaScript Clock">
+    <meta property="og:description" content="A stunning analog clock with beautiful gradients, smooth animations, and responsive design.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://your-username.github.io/beautiful-analog-clock">
+    <meta property="og:image" content="https://via.placeholder.com/1200x630/667eea/ffffff?text=Beautiful+Analog+Clock">
+    <meta property="og:site_name" content="Beautiful Analog Clock">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Beautiful Analog Clock - Modern JavaScript Clock">
+    <meta name="twitter:description" content="A stunning analog clock with beautiful gradients, smooth animations, and responsive design.">
+    <meta name="twitter:image" content="https://via.placeholder.com/1200x630/667eea/ffffff?text=Beautiful+Analog+Clock">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='45' fill='%23667eea'/%3E%3Ccircle cx='50' cy='50' r='40' fill='%23764ba2'/%3E%3Cline x1='50' y1='50' x2='50' y2='25' stroke='white' stroke-width='3'/%3E%3Cline x1='50' y1='50' x2='65' y2='50' stroke='white' stroke-width='2'/%3E%3C/svg%3E">
+    <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='45' fill='%23667eea'/%3E%3Ccircle cx='50' cy='50' r='40' fill='%23764ba2'/%3E%3Cline x1='50' y1='50' x2='50' y2='25' stroke='white' stroke-width='3'/%3E%3Cline x1='50' y1='50' x2='65' y2='50' stroke='white' stroke-width='2'/%3E%3C/svg%3E">
+    
+    <!-- Theme Color -->
+    <meta name="theme-color" content="#667eea">
+    <meta name="msapplication-TileColor" content="#667eea">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Preload critical resources -->
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" as="style">
+    <link rel="preload" href="style.css" as="style">
+</head>
+<body ">
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1 class="title">
+                <i class="fas fa-clock"></i>
+                 Analog Clock
+            </h1>
+            <div class="theme-toggle">
+                <button id="themeBtn" class="theme-btn">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+        </header>
+
+        <!-- Main Clock Container -->
+        <main class="main-content">
+            <div class="clock-container">
+                <div class="clock-face">
+                    <!-- Clock numbers -->
+                    <div class="clock-numbers">
+                        <span class="number" style="--i: 1">1</span>
+                        <span class="number" style="--i: 2">2</span>
+                        <span class="number" style="--i: 3">3</span>
+                        <span class="number" style="--i: 4">4</span>
+                        <span class="number" style="--i: 5">5</span>
+                        <span class="number" style="--i: 6">6</span>
+                        <span class="number" style="--i: 7">7</span>
+                        <span class="number" style="--i: 8">8</span>
+                        <span class="number" style="--i: 9">9</span>
+                        <span class="number" style="--i: 10">10</span>
+                        <span class="number" style="--i: 11">11</span>
+                        <span class="number" style="--i: 12">12</span>
+                    </div>
+                    
+                    <!-- Clock hands -->
+                    <div class="hand hour-hand" id="hour"></div>
+                    <div class="hand minute-hand" id="minute"></div>
+                    <div class="hand second-hand" id="second"></div>
+                    
+                    <!-- Center dot -->
+                    <div class="center-dot"></div>
+                </div>
+            </div>
+
+            <!-- Digital Display -->
+            <div class="digital-display">
+                <div class="time-display" id="digitalTime">12:00:00</div>
+                <div class="date-display" id="digitalDate">Monday, January 1, 2024</div>
+                <div class="timezone-display" id="timezone">UTC+0</div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Made with <i class="fas fa-heart"></i> for GitHub</p>
+            <div class="social-links">
+                <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+            </div>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

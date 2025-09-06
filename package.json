@@ -1,0 +1,49 @@
+{
+  "name": "beautiful-analog-clock",
+  "version": "1.0.0",
+  "description": "A stunning, modern analog clock with beautiful gradients, smooth animations, and responsive design",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "python -m http.server 8000",
+    "build": "echo 'No build process needed for static files'",
+    "serve": "npx serve .",
+    "deploy": "gh-pages -d ."
+  },
+  "keywords": [
+    "clock",
+    "analog",
+    "javascript",
+    "css",
+    "html",
+    "responsive",
+    "modern",
+    "beautiful",
+    "animation",
+    "theme",
+    "dark-mode",
+    "glassmorphism"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/beautiful-analog-clock.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/beautiful-analog-clock/issues"
+  },
+  "homepage": "https://your-username.github.io/beautiful-analog-clock",
+  "devDependencies": {
+    "gh-pages": "^4.0.0",
+    "serve": "^14.0.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+}
